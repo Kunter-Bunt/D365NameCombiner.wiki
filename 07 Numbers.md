@@ -1,0 +1,3 @@
+Numbers will be printed as they are represented at a low level, especially often having much more decimal places as you are used to in the frontend. Therefore [.NETs standard numeric formats](https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings) and [custom formats](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-numeric-format-strings) like "0.0000" or "0,00" may be used to shorten the output to the desired amount of decimal places.
+
+![Sample Configuration](images/NumberConfig.jpg)
